@@ -1,7 +1,7 @@
 {
-  "wersja": "2026.12.27.1858",
-  "data": "2026-12-27 18:58",
+  "wersja": "2026.12.27.1902",
+  "data": "2026-12-27 19:03",
   "plik": "OptimaWyciagi-Instalator.exe",
-  "sha256": "819D472507BCD6609403C6F0CDB4C9CDDBBEBD4E8A19A2054E5851B395659AA6",
-  "opis": "Jasne komunikaty: lista braków jako polecenia (pobierz z banku plik MT940/PDF za okres … i wrzuć do folderu Pobrane), gotowa do skopiowania; zbiorcze PDF-y Aliora nie są już czerwonym błędem."
+  "sha256": "79AA865E8B480FD7AB3C7A023981D56ABF475C6CCFC59B7B35A813F081DB7289",
+  "opis": "Reguły księgowania działają tylko na rachunkach bankowych (zapisy kasowe nie są zmieniane)."
 }
