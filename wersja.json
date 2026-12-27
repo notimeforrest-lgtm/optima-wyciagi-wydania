@@ -1,7 +1,7 @@
 {
-  "wersja": "2026.12.27.1723",
-  "data": "2026-12-27 17:24",
+  "wersja": "2026.12.27.1742",
+  "data": "2026-12-27 17:47",
   "plik": "OptimaWyciagi-Instalator.exe",
-  "sha256": "CBA815F06139D53CFA1A032D7146ACB0DBE2126B8BF9039277066914C36EACC2",
-  "opis": "Reguły księgowania: przy odsetkach (ODS) i opłatach bankowych podmiotem zapisu jest bank rachunku; poprawia też zapisy oznaczone wcześniej."
+  "sha256": "B8F0C872FC2BE699527BEFCA629C441777F6048FAFFF5710407582D2A8F44232",
+  "opis": "Pełna nazwa, adres i rachunek kontrahenta z pliku banku w zapisie; kontrahent dla nieokreślonych z NIP w tytule albo z Białej listy MF (nowy tylko przy danych pewnych); przycisk Reguły księgowania robi też uzupełnianie i wysyła log."
 }
