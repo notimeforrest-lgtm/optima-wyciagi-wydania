@@ -1,7 +1,7 @@
 {
-  "wersja": "2026.12.27.1632",
-  "data": "2026-12-27 16:33",
+  "wersja": "2026.12.27.1723",
+  "data": "2026-12-27 17:24",
   "plik": "OptimaWyciagi-Instalator.exe",
-  "sha256": "2B62CAAB2CA21F6277A71163845FC434D0663EA7B781B12956EED493A936EE59",
-  "opis": "Reguły księgowania po wczytaniu: rachunki VAT i przelewy z/na rachunek VAT – nie podlega, konto 149; opłaty bankowe – nie podlega, konto 462; odsetki (ODS) – nie podlega, konto 751-1-2. Przycisk Reguły księgowania dla zapisów już wczytanych."
+  "sha256": "CBA815F06139D53CFA1A032D7146ACB0DBE2126B8BF9039277066914C36EACC2",
+  "opis": "Reguły księgowania: przy odsetkach (ODS) i opłatach bankowych podmiotem zapisu jest bank rachunku; poprawia też zapisy oznaczone wcześniej."
 }
