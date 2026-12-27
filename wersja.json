@@ -1,7 +1,7 @@
 {
-  "wersja": "2026.12.27.1829",
-  "data": "2026-12-27 18:29",
+  "wersja": "2026.12.27.1845",
+  "data": "2026-12-27 18:45",
   "plik": "OptimaWyciagi-Instalator.exe",
-  "sha256": "84054EAD582F23A54A8F11F6E014AE899A681386D9B6F4A568F475A56F0FCC50",
-  "opis": "Kontrahenci z Białej listy: nie zakłada własnej firmy (przelewy między własnymi rachunkami); lepszy akronim (nazwa w cudzysłowie, bez słów ogólnych)."
+  "sha256": "51AA0AF83364B353B430BDAAE37C857DEA0C76181DA15C30EA87FFBC1661912C",
+  "opis": "Każdy przelew między własnymi rachunkami firmy (nie tylko z/na rachunek VAT) – nie podlega, konto 149."
 }
