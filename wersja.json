@@ -1,7 +1,7 @@
 {
-  "wersja": "2026.12.27.1511",
-  "data": "2026-12-27 15:11",
+  "wersja": "2026.12.27.1523",
+  "data": "2026-12-27 15:24",
   "plik": "OptimaWyciagi-Instalator.exe",
-  "sha256": "C91AB03B6649B0E66285614F3D79C62AE0FC4E2E19ED8064F7B852B487C0DC00",
-  "opis": "Pytanie o aktualizację pojawia się także przy automatycznym logowaniu (czeka, aż program skończy); kilka logów w tej samej minucie bez błędu plik już istnieje; logowanie z pakietem Finanse Basic z karty operatora."
+  "sha256": "84F32804A13E2679F39D8E8B0C356AC730CA1B6D3CC32A6620B5139917E61B11",
+  "opis": "Klucz subskrypcyjny: logowanie nową metodą Optimy LoginSubscription z pakietem Finanse Basic (stare logowanie nie dostawało licencji na zapis)."
 }
