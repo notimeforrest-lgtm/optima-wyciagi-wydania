@@ -1,7 +1,7 @@
 {
-  "wersja": "2026.12.27.1902",
-  "data": "2026-12-27 19:03",
+  "wersja": "2026.12.27.2131",
+  "data": "2026-12-27 22:49",
   "plik": "OptimaWyciagi-Instalator.exe",
-  "sha256": "79AA865E8B480FD7AB3C7A023981D56ABF475C6CCFC59B7B35A813F081DB7289",
-  "opis": "Reguły księgowania działają tylko na rachunkach bankowych (zapisy kasowe nie są zmieniane)."
+  "sha256": "78CC04FF41B480A5B5A647BC7CF3B474F22D323FE400964F5FFEC55FFB03443F",
+  "opis": "Opisy z PDF (Alior, ING, inne banki): typ operacji, Kwota VAT, Ident., FV, Tytuł, Ref. Automatyczne rozliczenia tylko pewne (numer dokumentu w opisie + ten sam kontrahent + kwota). Wpłata/wypłata gotówki i bankomat – nie podlega, 149. Płatność kartą u znanej firmy – kontrahent i rozliczenie z jedyną fakturą na tę kwotę."
 }
