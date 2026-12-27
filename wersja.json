@@ -1,7 +1,7 @@
 {
-  "wersja": "2026.12.27.1431",
-  "data": "2026-12-27 14:34",
+  "wersja": "2026.12.27.1447",
+  "data": "2026-12-27 14:48",
   "plik": "OptimaWyciagi-Instalator.exe",
-  "sha256": "A97B806BD687C889E88731C090F150A16D0B84BCAED2EC4DBA703FB9840C5008",
-  "opis": "Log po wczytaniu i po błędzie wysyła się sam do serwisu (zaszyfrowany kluczem serwisu); przycisk Wyślij log do serwisu wysyła od razu."
+  "sha256": "B487276212D606637E803422AD4C6D371434D755DC4AEF3A745CC747BAD991A2",
+  "opis": "Licencje: gdy Optima nie pozwala na zapis (tryb tylko do odczytu), program sam loguje się ponownie z Kasą/Bankiem Plus (pakiet Finanse Basic) i innymi zestawami modułów; w logu pełny spis licencji z klucza."
 }
