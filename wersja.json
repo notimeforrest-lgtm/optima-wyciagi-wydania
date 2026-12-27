@@ -1,7 +1,7 @@
 {
-  "wersja": "2026.12.27.1523",
-  "data": "2026-12-27 15:24",
+  "wersja": "2026.12.27.1533",
+  "data": "2026-12-27 15:34",
   "plik": "OptimaWyciagi-Instalator.exe",
-  "sha256": "84F32804A13E2679F39D8E8B0C356AC730CA1B6D3CC32A6620B5139917E61B11",
-  "opis": "Klucz subskrypcyjny: logowanie nową metodą Optimy LoginSubscription z pakietem Finanse Basic (stare logowanie nie dostawało licencji na zapis)."
+  "sha256": "529D304C8725B8C3F1DB38430EE524C1376061D8340DAE59C7E772EA92BA463D",
+  "opis": "Subskrypcja: program od razu loguje się z Finanse Basic (LoginSubscription), a przy kluczu klasycznym przechodzi na zwykłe logowanie; pełny powód błędu logowania w logu; czerwone wiersze podglądu w logu; poprawiony błąd Odwołanie do obiektu."
 }
