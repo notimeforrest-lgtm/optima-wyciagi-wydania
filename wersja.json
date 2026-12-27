@@ -1,7 +1,7 @@
 {
-  "wersja": "2026.12.27.1347",
-  "data": "2026-12-27 13:48",
+  "wersja": "2026.12.27.1355",
+  "data": "2026-12-27 13:56",
   "plik": "OptimaWyciagi-Instalator.exe",
-  "sha256": "2739A95C4F7E0C31D64088F4E89867A924C47AC405745BFCB7FF64178995E0ED",
-  "opis": "Pierwsze wydanie z aktualizacjami: folder Pobrane (wyciągi wielu firm w jednym miejscu), porządkowanie folderu i ZIP-ów, braki z nazwą banku, przycisk Wyślij log do serwisu."
+  "sha256": "480D8DF0BA00A2E7E35546BD5420D8639AFCAD70D0734ACFC380D33ECA83A8B4",
+  "opis": "Poprawki po teście w MAB: PDF pobrany z banku drugi raz (ta sama treść) traktowany jako duplikat; braki liczone raz na wyciąg (bez fałszywych braków MT940 z podwójnych PDF); w logu prawdziwy numer wersji."
 }
