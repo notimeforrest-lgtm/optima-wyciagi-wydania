@@ -1,7 +1,7 @@
 {
-  "wersja": "2026.12.27.1750",
-  "data": "2026-12-27 17:51",
+  "wersja": "2026.12.27.1829",
+  "data": "2026-12-27 18:29",
   "plik": "OptimaWyciagi-Instalator.exe",
-  "sha256": "42A10EF65DFA7A1DC409234B86B8FE4FBC66A14E867FCCEAB926DC4B30FC8B08",
-  "opis": "ZUS: przelew na rachunek ZUS – podmiot urząd ZUS, konto ZUS z Optimy (224-…), rozliczenie z jedyną płatnością ZUS na tę kwotę. Opłata za przelew ekspresowy (Alior: sam opis Przelew Express Elixir) jak opłata bankowa."
+  "sha256": "84054EAD582F23A54A8F11F6E014AE899A681386D9B6F4A568F475A56F0FCC50",
+  "opis": "Kontrahenci z Białej listy: nie zakłada własnej firmy (przelewy między własnymi rachunkami); lepszy akronim (nazwa w cudzysłowie, bez słów ogólnych)."
 }
