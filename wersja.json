@@ -1,7 +1,7 @@
 {
-  "wersja": "2026.12.27.1541",
-  "data": "2026-12-27 15:41",
+  "wersja": "2026.12.27.1556",
+  "data": "2026-12-27 15:57",
   "plik": "OptimaWyciagi-Instalator.exe",
-  "sha256": "633E17FB1E20ECBDB9C29BD3136BD441A14EC12EB310C18F092EC64F05694BBC",
-  "opis": "Subskrypcja: parametry logowania z Finanse Basic odczytywane z Optimy zainstalowanej na komputerze (różnią się w Optimie 2027.00 i 2027.01)."
+  "sha256": "159FB019DCA300AEFE1DFB00F4F6D3F1BB7E17E0568EC8BBC0FAF339847DF37D",
+  "opis": "Nowa ikona programu: biała litera W na niebieskim (program, okno, instalator, skrót na pulpicie)."
 }
