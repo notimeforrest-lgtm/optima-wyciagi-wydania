@@ -1,7 +1,7 @@
 {
-  "wersja": "2026.12.27.2131",
-  "data": "2026-12-27 22:49",
+  "wersja": "2026.12.27.2359",
+  "data": "2026-12-28 00:22",
   "plik": "OptimaWyciagi-Instalator.exe",
-  "sha256": "78CC04FF41B480A5B5A647BC7CF3B474F22D323FE400964F5FFEC55FFB03443F",
-  "opis": "Opisy z PDF (Alior, ING, inne banki): typ operacji, Kwota VAT, Ident., FV, Tytuł, Ref. Automatyczne rozliczenia tylko pewne (numer dokumentu w opisie + ten sam kontrahent + kwota). Wpłata/wypłata gotówki i bankomat – nie podlega, 149. Płatność kartą u znanej firmy – kontrahent i rozliczenie z jedyną fakturą na tę kwotę."
+  "sha256": "C3AFAD36EE1CBE6AB427441F2C4299D1DAAA5FD32CA115BFAAA0285BB04732EB",
+  "opis": "Poprawka: polskie znaki w komunikatach reguł księgowania (log); rozpoznawanie „opłat” z literą ł; z opisów z PDF Aliora usunięte resztki nazwy firmy i stopki bankowości."
 }
