@@ -1,7 +1,7 @@
 {
-  "wersja": "2026.12.27.1845",
-  "data": "2026-12-27 18:45",
+  "wersja": "2026.12.27.1854",
+  "data": "2026-12-27 18:55",
   "plik": "OptimaWyciagi-Instalator.exe",
-  "sha256": "51AA0AF83364B353B430BDAAE37C857DEA0C76181DA15C30EA87FFBC1661912C",
-  "opis": "Każdy przelew między własnymi rachunkami firmy (nie tylko z/na rachunek VAT) – nie podlega, konto 149."
+  "sha256": "89A5E1920531C5CE32C2A3F6C1539316ABA1A1CD651AFC197FC6D9328CA1B6E0",
+  "opis": "Reguły: zapisy z rejestru VAT (płatności faktur, np. Opłaty pocztowe) nie są traktowane jak opłata bankowa; opłata bankowa tylko gdy podmiotem jest bank albo brak kontrahenta."
 }
