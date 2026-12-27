@@ -1,7 +1,7 @@
 {
-  "wersja": "2026.12.27.1742",
-  "data": "2026-12-27 17:47",
+  "wersja": "2026.12.27.1750",
+  "data": "2026-12-27 17:51",
   "plik": "OptimaWyciagi-Instalator.exe",
-  "sha256": "B8F0C872FC2BE699527BEFCA629C441777F6048FAFFF5710407582D2A8F44232",
-  "opis": "Pełna nazwa, adres i rachunek kontrahenta z pliku banku w zapisie; kontrahent dla nieokreślonych z NIP w tytule albo z Białej listy MF (nowy tylko przy danych pewnych); przycisk Reguły księgowania robi też uzupełnianie i wysyła log."
+  "sha256": "42A10EF65DFA7A1DC409234B86B8FE4FBC66A14E867FCCEAB926DC4B30FC8B08",
+  "opis": "ZUS: przelew na rachunek ZUS – podmiot urząd ZUS, konto ZUS z Optimy (224-…), rozliczenie z jedyną płatnością ZUS na tę kwotę. Opłata za przelew ekspresowy (Alior: sam opis Przelew Express Elixir) jak opłata bankowa."
 }
