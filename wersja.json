@@ -1,7 +1,7 @@
 {
-  "wersja": "2026.12.28.1356",
-  "data": "2026-12-28 13:59",
+  "wersja": "2026.12.28.1454",
+  "data": "2026-12-28 14:56",
   "plik": "OptimaWyciagi-Instalator.exe",
-  "sha256": "3CEFFCF2208D467851338EFA4254F0162F8496FC6C673C324E6BC846D99E4420",
-  "opis": "Pobrane: MT940 rozpoznawany po tresci (takze .txt, np. ERSTE); log wyjasnia kazdy pominiety plik (rachunek, powod) i brak rachunku w Optimie."
+  "sha256": "B1D842803EF1232EF45B72EF8621496FD84BFD7166C54A78588ECDF9F2561DB2",
+  "opis": "Polskie znaki: MT940 w UTF-8 (ERSTE) przekazywany Optimie w 852; naprawa krzakow w juz wczytanych zapisach. Regula 149 dla przelewow wlasnych po opisie; log zapisow bez reguly."
 }
