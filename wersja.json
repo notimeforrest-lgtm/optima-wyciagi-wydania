@@ -1,7 +1,7 @@
 {
-  "wersja": "2026.12.28.0847",
-  "data": "2026-12-28 09:02",
+  "wersja": "2026.12.28.1356",
+  "data": "2026-12-28 13:59",
   "plik": "OptimaWyciagi-Instalator.exe",
-  "sha256": "8F88054255E8DBE5DE2278D797AD1418294A46FB255B083FE0955DFF2D4AA44F",
-  "opis": "Zapamietywanie hasla w oknie logowania - osobno dla kazdego operatora (np. IMPORTER), na tym komputerze, zaszyfrowane; program sam wpisuje ostatniego operatora. Przycisk Reguly ksiegowania sam najpierw sprawdza wyciagi (opisy z PDF, kontrahenci, karty takze bez Gotowe). ING: adres nie wpada do nazwy kontrahenta; nazwa nie jest nadpisywana, gdy zapis ma kontrahenta."
+  "sha256": "3CEFFCF2208D467851338EFA4254F0162F8496FC6C673C324E6BC846D99E4420",
+  "opis": "Pobrane: MT940 rozpoznawany po tresci (takze .txt, np. ERSTE); log wyjasnia kazdy pominiety plik (rachunek, powod) i brak rachunku w Optimie."
 }
