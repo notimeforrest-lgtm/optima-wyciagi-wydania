@@ -1,7 +1,7 @@
 {
-  "wersja": "2026.12.28.1612",
-  "data": "2026-12-28 16:54",
+  "wersja": "2026.12.28.1701",
+  "data": "2026-12-28 17:05",
   "plik": "OptimaWyciagi-Instalator.exe",
-  "sha256": "6B9B279E0CEFF8B95E92839F6EA5ABC57DF8EC2AE66DDA893DB76ABEDE55A57F",
-  "opis": "Reguly: przelew na/z wlasnego rachunku (np. VAT) zawsze 149 i nie podlega (pelny numer 26 cyfr); urzad skarbowy firmy dla przelewow /TI/ /SFP/; Centrum Uslug Rozliczeniowych 462; konto kontrahenta z historii (KIP); wynagrodzenia na konto pracownika 231-/230-."
+  "sha256": "EE1DC4EB09BCAE25B6F1ECFDA9EC23504025FBDF142985F4B29F8239B5C1B4DF",
+  "opis": "Numer wersji zawsze widoczny (tytul okna + link sprawdz aktualizacje); sprawdzanie aktualizacji przy starcie, zmianie firmy i co 30 min, 20 s, drugi adres, wynik zawsze w logu. Zawiera reguly z 1612."
 }
