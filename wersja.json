@@ -1,7 +1,7 @@
 {
-  "wersja": "2026.12.28.1517",
-  "data": "2026-12-28 15:51",
+  "wersja": "2026.12.28.1612",
+  "data": "2026-12-28 16:54",
   "plik": "OptimaWyciagi-Instalator.exe",
-  "sha256": "D12C5BC9922143AE30EDDC94D2E13AAF133391DD1AEC3CFABBF4C43F78F90E6A",
-  "opis": "ERSTE: format :86: >20/>31/>32 (rachunek i nazwa drugiej strony); regula 149 dla przelewow miedzy wlasnymi rachunkami (VAT split payment), takze nie podlega i kontrahent = sama firma; bez przypisania kontrahenta przy NIP firmy; odczyt PDF ERSTE (saldo, numer, data, rachunek)."
+  "sha256": "6B9B279E0CEFF8B95E92839F6EA5ABC57DF8EC2AE66DDA893DB76ABEDE55A57F",
+  "opis": "Reguly: przelew na/z wlasnego rachunku (np. VAT) zawsze 149 i nie podlega (pelny numer 26 cyfr); urzad skarbowy firmy dla przelewow /TI/ /SFP/; Centrum Uslug Rozliczeniowych 462; konto kontrahenta z historii (KIP); wynagrodzenia na konto pracownika 231-/230-."
 }
