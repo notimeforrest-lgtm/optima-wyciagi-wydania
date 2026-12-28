@@ -1,7 +1,7 @@
 {
-  "wersja": "2026.12.27.2359",
-  "data": "2026-12-28 00:22",
+  "wersja": "2026.12.28.0112",
+  "data": "2026-12-28 01:13",
   "plik": "OptimaWyciagi-Instalator.exe",
-  "sha256": "C3AFAD36EE1CBE6AB427441F2C4299D1DAAA5FD32CA115BFAAA0285BB04732EB",
-  "opis": "Poprawka: polskie znaki w komunikatach reguł księgowania (log); rozpoznawanie „opłat” z literą ł; z opisów z PDF Aliora usunięte resztki nazwy firmy i stopki bankowości."
+  "sha256": "594303368FF6621BBD498FBDCE25D8C62BCA71B1427240670923FC59BCDD69BB",
+  "opis": "Logowanie: kolejne próby (Finanse Basic, Finanse Pro, moduły z karty operatora, klasycznie) i powód każdej próby – operator z pakietem Finanse Basic nie jest już zmuszany do Kasy/Banku. Okno pokazuje folder Pobrane. Reguły: wypłata w bankomacie (149), wynagrodzenia pracowników (konto z planu kont), płatności kartą Facebook/Apple/Google/Microsoft – kontrahent rozpoznany albo założony."
 }
