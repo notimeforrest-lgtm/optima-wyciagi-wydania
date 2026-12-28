@@ -1,7 +1,7 @@
 {
-  "wersja": "2026.12.28.1454",
-  "data": "2026-12-28 14:56",
+  "wersja": "2026.12.28.1517",
+  "data": "2026-12-28 15:51",
   "plik": "OptimaWyciagi-Instalator.exe",
-  "sha256": "B1D842803EF1232EF45B72EF8621496FD84BFD7166C54A78588ECDF9F2561DB2",
-  "opis": "Polskie znaki: MT940 w UTF-8 (ERSTE) przekazywany Optimie w 852; naprawa krzakow w juz wczytanych zapisach. Regula 149 dla przelewow wlasnych po opisie; log zapisow bez reguly."
+  "sha256": "D12C5BC9922143AE30EDDC94D2E13AAF133391DD1AEC3CFABBF4C43F78F90E6A",
+  "opis": "ERSTE: format :86: >20/>31/>32 (rachunek i nazwa drugiej strony); regula 149 dla przelewow miedzy wlasnymi rachunkami (VAT split payment), takze nie podlega i kontrahent = sama firma; bez przypisania kontrahenta przy NIP firmy; odczyt PDF ERSTE (saldo, numer, data, rachunek)."
 }
