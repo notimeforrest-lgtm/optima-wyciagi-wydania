@@ -1,7 +1,7 @@
 {
-  "wersja": "2026.12.28.1721",
-  "data": "2026-12-28 17:23",
+  "wersja": "2026.12.28.1829",
+  "data": "2026-12-28 19:38",
   "plik": "OptimaWyciagi-Instalator.exe",
-  "sha256": "392AA14125D017CF863F2943D702D75457599C31394863807CDDDC3DC59D4675",
-  "opis": "Wspolny folder Pobrane zakladany automatycznie (uklad <udzial>\\<FIRMA>\\Wyciagi) - ten sam sposob pracy w kazdej firmie; konto kontrahenta: przy analityce kontrahentow konto tego kontrahenta, nigdy ogolne."
+  "sha256": "19F648CA98BA1551335A7F4BA918C5E18414F6F90B224676B3EFDEB16847584E",
+  "opis": "Ustawienia regul dla kazdej firmy (plik <ini>-reguly.ini, wartosci z planu kont i historii); konto wpisywane tylko gdy istnieje i jest analityczne/slownikowe; zakres regul tylko wczytane wyciagi lub ostatnie 45 dni; dziennik zmian; tryb napraw (naprawa ERPS)."
 }
