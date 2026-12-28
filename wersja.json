@@ -1,7 +1,7 @@
 {
-  "wersja": "2026.12.28.1701",
-  "data": "2026-12-28 17:05",
+  "wersja": "2026.12.28.1721",
+  "data": "2026-12-28 17:23",
   "plik": "OptimaWyciagi-Instalator.exe",
-  "sha256": "EE1DC4EB09BCAE25B6F1ECFDA9EC23504025FBDF142985F4B29F8239B5C1B4DF",
-  "opis": "Numer wersji zawsze widoczny (tytul okna + link sprawdz aktualizacje); sprawdzanie aktualizacji przy starcie, zmianie firmy i co 30 min, 20 s, drugi adres, wynik zawsze w logu. Zawiera reguly z 1612."
+  "sha256": "392AA14125D017CF863F2943D702D75457599C31394863807CDDDC3DC59D4675",
+  "opis": "Wspolny folder Pobrane zakladany automatycznie (uklad <udzial>\\<FIRMA>\\Wyciagi) - ten sam sposob pracy w kazdej firmie; konto kontrahenta: przy analityce kontrahentow konto tego kontrahenta, nigdy ogolne."
 }
