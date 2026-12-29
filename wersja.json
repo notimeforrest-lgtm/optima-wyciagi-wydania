@@ -1,7 +1,7 @@
 {
-  "wersja": "2026.12.28.1829",
-  "data": "2026-12-28 19:38",
+  "wersja": "2026.12.29.1529",
+  "data": "2026-12-29 15:29",
   "plik": "OptimaWyciagi-Instalator.exe",
-  "sha256": "19F648CA98BA1551335A7F4BA918C5E18414F6F90B224676B3EFDEB16847584E",
-  "opis": "Ustawienia regul dla kazdej firmy (plik <ini>-reguly.ini, wartosci z planu kont i historii); konto wpisywane tylko gdy istnieje i jest analityczne/slownikowe; zakres regul tylko wczytane wyciagi lub ostatnie 45 dni; dziennik zmian; tryb napraw (naprawa ERPS)."
+  "sha256": "9C3BC8D1362EB0E48B8E1267E50A20982E66A34F635935BE18949AEFC5296367",
+  "opis": "Nowy przycisk „Napisz do nas / zgłoś pomysł” obok „Wyślij log do serwisu”. Napisz uwagę lub pomysł na rozwój programu i podaj swój e-mail – odczytamy i odpiszemy. Wiadomość wysyłana jest bezpiecznie (szyfrowana) do serwisu, hasła do poczty nie są w programie. Adres e-mail zapamiętuje się na kolejny raz."
 }
