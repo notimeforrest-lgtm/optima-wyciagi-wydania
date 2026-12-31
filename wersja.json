@@ -1,7 +1,7 @@
 {
-  "wersja": "2026.12.31.0233",
-  "data": "2026-12-31 02:34",
+  "wersja": "2026.12.31.0317",
+  "data": "2026-12-31 03:18",
   "plik": "OptimaWyciagi-Instalator.exe",
-  "sha256": "B503023BA06E331F145195701588BDD582E5FEFDCA1A0C26F1D79DC4CBCBE692",
-  "opis": "Do logu wysylanego do serwisu dolaczany jest plik poprawek ksiegowej (<firma>-nauka.ini) - serwis widzi, ktore reguly ksiegowe trzeba poprawic, i moze je ulepszyc dla wszystkich biur."
+  "sha256": "3CE54B74E1E3F82FD2F92E7B153E711245942CEC369F6ADAD596B4CB3E924D2A",
+  "opis": "Nowy wiersz w oknie: Zapisy juz w Optimie - od [data]. Domyslnie poczatek poprzedniego miesiaca, bez wpisywania w plik ustawien. Pola wyboru: uzupelnij dane z wyciagow, reguly ksiegowania, rozlicz oraz tylko podglad (nic nie zapisuje, wynik w dzienniku). Przycisk Uruchom / Podglad. Bledna data w ustawieniach firmy jest pokazywana jako ostrzezenie."
 }
