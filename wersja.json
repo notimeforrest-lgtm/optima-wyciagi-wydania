@@ -1,7 +1,7 @@
 {
-  "wersja": "2026.12.31.0317",
-  "data": "2026-12-31 03:18",
+  "wersja": "2026.12.31.0930",
+  "data": "2026-12-31 09:35",
   "plik": "OptimaWyciagi-Instalator.exe",
-  "sha256": "3CE54B74E1E3F82FD2F92E7B153E711245942CEC369F6ADAD596B4CB3E924D2A",
-  "opis": "Nowy wiersz w oknie: Zapisy juz w Optimie - od [data]. Domyslnie poczatek poprzedniego miesiaca, bez wpisywania w plik ustawien. Pola wyboru: uzupelnij dane z wyciagow, reguly ksiegowania, rozlicz oraz tylko podglad (nic nie zapisuje, wynik w dzienniku). Przycisk Uruchom / Podglad. Bledna data w ustawieniach firmy jest pokazywana jako ostrzezenie."
+  "sha256": "EB44A846501E5EE7B222CFC706F270B578C23EB52F982420368A9CCD0D3477B1",
+  "opis": "Rozliczanie jak Optima: ten sam kontrahent i ta sama kwota (para jednoznaczna, faktura do 7 dni po przelewie, poza buforem; wyłączenie: Rozliczanie.KontrahentKwota = nie). Program szanuje ustawienie 'nie rozliczać' z karty kontrahenta. Reguła opłat bankowych rozpoznaje skróty ING (Opł.przel., Opł.Expr.Elixir, Opł-tr.nis. SORBNET). Przelewy do ZUS po nazwie odbiorcy (np. zajęcie rachunku) dostają podmiot ZUS i konto ZUS."
 }
