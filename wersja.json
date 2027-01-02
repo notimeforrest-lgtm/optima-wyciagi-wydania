@@ -1,7 +1,7 @@
 {
-  "wersja": "2027.1.1.2329",
-  "data": "2027-01-02 01:29",
+  "wersja": "2027.1.2.1308",
+  "data": "2027-01-02 13:08",
   "plik": "OptimaWyciagi-Instalator.exe",
-  "sha256": "253C2CED67EEBB5334C847F060667D712BB4C99A74F6041042FE8492EE10F32A",
-  "opis": "ZIFO (Zen It Flow dla Optimy) - spokojny przepływ danych dla Twojego systemu. Alior: poprawne opisy przelewów z pliku MT940 (4-cyfrowy kod transakcji). Nowa nazwa programu w oknie: ZIFO."
+  "sha256": "34BAB8F3B8B8A9170DB81DCA23BCDA52E38067E8AE33CA2412528AEEE58463A4",
+  "opis": "ZIFO (Zen It Flow dla Optimy) - spokojny przepływ danych dla Twojego systemu. Bank Millennium: wczytywanie wyciągu z samego PDF (bez MT940) - program sprawdza salda i sumy z PDF, zakłada raport i podpina PDF. Nieznane PDF w Pobranych są opisywane w logu (autoedukacja)."
 }
